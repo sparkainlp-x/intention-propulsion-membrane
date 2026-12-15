@@ -1,0 +1,106 @@
+{
+  "primary": {
+    "H1": {
+      "independent": {
+        "lock": 1.0,
+        "err": 0.04106548318324589,
+        "energy": 4.040438116638727
+      },
+      "common": {
+        "lock": 0.921875,
+        "err": 0.09736949990479193,
+        "energy": 2.8607464985964515
+      },
+      "anchored_exempt_k08": {
+        "lock": 1.0,
+        "err": 0.03403024315362169,
+        "energy": 6.2219506585598925
+      },
+      "common_over_independent": 2.3710788807793026,
+      "anchored_over_common": 0.3494959220998005,
+      "anchored_over_independent": 0.8286823998093252,
+      "pass": true
+    },
+    "H2": {
+      "plain_ternary": {
+        "lock": 1.0,
+        "err": 0.06301884971340671,
+        "energy": 10.4549560546875,
+        "sat_frac": 0.6697119140625001
+      },
+      "ternary_memory": {
+        "lock": 1.0,
+        "err": 0.05796277627106127,
+        "energy": 10.730749511718749,
+        "sat_frac": 0.6787744140625
+      },
+      "err_ratio_memory_over_plain": 0.9197688712926506,
+      "pass": true
+    },
+    "exploratory": {
+      "anchored_exempt_wrap_k08": {
+        "lock": 1.0,
+        "err": 0.03402580646059569,
+        "energy": 6.8867052812289495
+      },
+      "ternary_memory_mk05": {
+        "lock": 1.0,
+        "err": 0.059426451216476814,
+        "energy": 10.61055908203125,
+        "sat_frac": 0.67431640625
+      }
+    }
+  },
+  "robustness": {
+    "H1": {
+      "independent": {
+        "lock": 1.0,
+        "err": 0.040859477021022134,
+        "energy": 4.102486821424041
+      },
+      "common": {
+        "lock": 0.96875,
+        "err": 0.08007705162174245,
+        "energy": 2.910931137960413
+      },
+      "anchored_exempt_k08": {
+        "lock": 1.0,
+        "err": 0.0326136544490621,
+        "energy": 6.273743004212887
+      },
+      "common_over_independent": 1.9598158728400497,
+      "anchored_over_common": 0.4072784123361364,
+      "anchored_over_independent": 0.7981906971614547,
+      "pass": true
+    },
+    "H2": {
+      "plain_ternary": {
+        "lock": 1.0,
+        "err": 0.062226826270829705,
+        "energy": 10.48970947265625,
+        "sat_frac": 0.6693652343750001
+      },
+      "ternary_memory": {
+        "lock": 1.0,
+        "err": 0.05705305297676004,
+        "energy": 10.77030029296875,
+        "sat_frac": 0.680849609375
+      },
+      "err_ratio_memory_over_plain": 0.9168562241700732,
+      "pass": true
+    },
+    "exploratory": {
+      "anchored_exempt_wrap_k08": {
+        "lock": 1.0,
+        "err": 0.03261080185668447,
+        "energy": 6.947279348085726
+      },
+      "ternary_memory_mk05": {
+        "lock": 1.0,
+        "err": 0.058496589233182086,
+        "energy": 10.65015869140625,
+        "sat_frac": 0.6748388671875001
+      }
+    }
+  }
+}
